@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="150" cy="150" r="150" fill="#3498db"/>
+  
+  <!-- Head -->
+  <circle cx="150" cy="120" r="60" fill="#f4f4f4"/>
+  
+  <!-- Body -->
+  <path d="M150,180 L150,280 Q150,300 130,290 L80,260 Q60,250 60,230 L60,200 Q60,180 80,170 L150,180 Z" fill="#f4f4f4"/>
+  <path d="M150,180 L150,280 Q150,300 170,290 L220,260 Q240,250 240,230 L240,200 Q240,180 220,170 L150,180 Z" fill="#f4f4f4"/>
+  
+  <!-- Initials -->
+  <text x="150" y="160" font-family="Arial, sans-serif" font-size="70" font-weight="bold" text-anchor="middle" fill="#2d3e50">AP</text>
+</svg>
